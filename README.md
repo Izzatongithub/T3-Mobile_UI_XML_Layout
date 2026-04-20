@@ -1,5 +1,5 @@
-- **Nama** : Slamet Kopling  
-- **NIM**  : F1D02310111  
+- **Nama** : Izzat Nazhiefa
+- **NIM**  : F1D02310114  
 
 ## 📱 Hasil Aplikasi
 
