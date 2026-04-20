@@ -1,0 +1,12 @@
+<selector xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <!-- Default -->
+    <item>
+        <shape>
+            <solid android:color="@color/overlay_dark" />
+            <corners android:radius="@dimen/corner_radius_sm"/>
+            <stroke android:width="2dp" android:color="@color/overlay_dark"/>
+        </shape>
+    </item>
+
+</selector>

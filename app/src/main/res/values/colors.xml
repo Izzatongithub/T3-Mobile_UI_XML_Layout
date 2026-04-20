@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <!-- ============================================ -->
+    <!-- PRIMARY COLORS (Material Design) -->
+    <!-- ============================================ -->
+    <color name="purple_200">#FFBB86FC</color>
+    <color name="purple_500">#FF6200EE</color>
+    <color name="purple_700">#FF3700B3</color>
+
+    <!-- ============================================ -->
+    <!-- SECONDARY COLORS -->
+    <!-- ============================================ -->
+    <color name="teal_200">#FF03DAC5</color>
+    <color name="teal_700">#FF018786</color>
+
+    <!-- ============================================ -->
+    <!-- BASIC COLORS -->
+    <!-- ============================================ -->
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="transparent">#00000000</color>
+
+    <!-- ============================================ -->
+    <!-- BRAND COLORS (Warna identitas aplikasi) -->
+    <!-- ============================================ -->
+    <color name="colorPrimary">#1976D2</color>
+    <color name="colorPrimaryDark">#1565C0</color>
+    <color name="colorPrimaryLight">#42A5F5</color>
+    <color name="colorAccent">#FF5722</color>
+
+    <!-- ============================================ -->
+    <!-- STATUS COLORS -->
+    <!-- ============================================ -->
+    <color name="colorSuccess">#4CAF50</color>
+    <color name="colorError">#F44336</color>
+    <color name="colorWarning">#FF9800</color>
+    <color name="colorInfo">#2196F3</color>
+
+    <!-- ============================================ -->
+    <!-- TEXT COLORS -->
+    <!-- ============================================ -->
+    <color name="textPrimary">#212121</color>
+    <color name="textSecondary">#757575</color>
+    <color name="textHint">#BDBDBD</color>
+    <color name="textOnPrimary">#FFFFFF</color>
+    <color name="textLink">#1976D2</color>
+
+    <!-- ============================================ -->
+    <!-- BACKGROUND COLORS -->
+    <!-- ============================================ -->
+    <color name="bgPrimary">#FFFFFF</color>
+    <color name="bgSecondary">#F5F5F5</color>
+    <color name="bgCard">#FFFFFF</color>
+    <color name="bgDivider">#E0E0E0</color>
+
+    <!-- ============================================ -->
+    <!-- COLORS WITH TRANSPARENCY (Alpha) -->
+    <!-- Format: #AARRGGBB (AA = Alpha/Opacity) -->
+    <!-- ============================================ -->
+    <color name="overlay_dark">#80000000</color>    <!-- 50% black -->
+    <color name="overlay_light">#80FFFFFF</color>   <!-- 50% white -->
+    <color name="ripple_dark">#1F000000</color>     <!-- 12% black -->
+    <color name="ripple_light">#1FFFFFFF</color>    <!-- 12% white -->
+    <color name="shadow">#29000000</color>          <!-- 16% black -->
+
+</resources>
